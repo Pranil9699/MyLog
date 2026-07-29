@@ -1,0 +1,6 @@
+{
+  "name": "MyLog",
+  "description": "Smart daily logging and mood tracking app with Room database, offline support, interactive animations, dark mode, and blockchain data integrity verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
